@@ -1,0 +1,146 @@
+.damgora{--ink:#1e1e1e;--muted:#5c5f62;--line:#e2e4e7;--accent:var(--wp-admin-theme-color,#3858e9);color:var(--ink)}
+.damgora *,.damgora *::before{box-sizing:border-box}
+
+/* Header */
+.damgora .dgr-header{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:24px 0 20px}
+.damgora .dgr-header h1{font-size:26px;font-weight:600;line-height:1.25;padding:0;margin:0;overflow-wrap:anywhere}
+.damgora .dgr-lead{margin:4px 0 0;font-size:14px;color:var(--muted)}
+.damgora .wp-header-end{margin:0;border:0;visibility:hidden}
+.damgora .dgr-back{margin:20px 0 -12px}
+.damgora .dgr-back a{text-decoration:none}
+.damgora .notice{margin:0 0 20px}
+
+/* Surfaces */
+.damgora .dgr-card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:24px 28px;margin:0 0 20px}
+.damgora .dgr-card h2,.damgora .dgr-dialog h2{font-size:16px;font-weight:600;line-height:1.4;margin:0 0 12px;padding:0}
+.damgora .dgr-card p,.damgora .dgr-dialog p{font-size:14px;line-height:1.55}
+.damgora .dgr-card.dgr-flush{padding:0;overflow:hidden}
+.damgora .dgr-flush>h2{padding:20px 28px 4px;margin:0}
+
+/* Fields */
+.damgora .dgr-field{margin:0 0 20px}
+.damgora .dgr-field:last-child{margin-bottom:0}
+.damgora .dgr-field>label:not(.dgr-choice),.damgora .dgr-card p>label:not(.dgr-choice),.damgora .dgr-pair label{display:block;font-size:14px;font-weight:600;margin:0 0 6px}
+.damgora input:is([type=text],[type=url],[type=search],[type=number]),.damgora textarea,.damgora select{width:100%;max-width:none;min-height:40px;margin:0;padding:8px 12px;font-size:14px;line-height:1.5;color:var(--ink);border:1px solid #8c8f94;border-radius:6px;box-shadow:none}
+.damgora select{padding-right:32px}
+.damgora input:is([type=text],[type=url],[type=search],[type=number]):focus,.damgora textarea:focus,.damgora select:focus{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent);outline:2px solid transparent}
+.damgora ::placeholder{color:#6b6e72}
+.damgora .dgr-hint,.damgora .description{display:block;margin:6px 0 0;color:var(--muted);font-size:13px!important;line-height:1.5}
+.damgora .dgr-choice{display:flex;align-items:flex-start;gap:10px;padding:5px 0;font-size:14px;line-height:1.45}
+.damgora .dgr-choice input:is([type=radio],[type=checkbox]){flex:none;margin:1px 0 0}
+.damgora .dgr-button.button{min-height:40px;padding:0 18px;font-size:14px;font-weight:500;line-height:38px;border-radius:6px;white-space:nowrap}
+.damgora .dgr-buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+
+/* File field */
+.damgora .dgr-drop{position:relative;padding:22px 20px;text-align:center;border:1px dashed #8c8f94;border-radius:8px;background:#fafafa;transition:background-color .12s,border-color .12s}
+.damgora .dgr-drop strong,.damgora .dgr-drop span{display:block;font-size:14px;line-height:1.5;overflow-wrap:anywhere}
+.damgora .dgr-drop span{color:var(--muted);font-size:13px}
+.damgora .dgr-drop input[type=file]{position:absolute;inset:0;width:100%;height:100%;max-width:none;margin:0;opacity:0;cursor:pointer}
+.damgora .dgr-drop:hover,.damgora .dgr-drop.is-over{border-color:var(--accent);background:#fff}
+.damgora .dgr-drop:focus-within{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+.damgora .dgr-drop.has-file{border-style:solid;background:#fff}
+.damgora .dgr-drop.has-error{border-color:#b3261e}
+.damgora .dgr-drop.has-error span{color:#b3261e}
+
+/* First document */
+.damgora .dgr-start{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:56px;padding:40px}
+.damgora .dgr-start h2{font-size:22px;line-height:1.3}
+.damgora .dgr-start p{max-width:42ch}
+
+/* Dialog */
+.damgora .dgr-dialog{width:min(520px,calc(100vw - 32px));max-height:calc(100vh - 64px);padding:28px;border:0;border-radius:12px;color:var(--ink);box-shadow:0 16px 48px rgba(0,0,0,.24)}
+.damgora .dgr-dialog::backdrop{background:rgba(0,0,0,.45)}
+.damgora .dgr-dialog h2{font-size:20px;margin-bottom:20px}
+
+/* Tables */
+.damgora .dgr-table{width:100%;border-collapse:collapse}
+.damgora .dgr-table th{padding:14px 14px 10px;text-align:left;font-size:13px;font-weight:500;color:var(--muted)}
+.damgora .dgr-table td{padding:14px;border-top:1px solid var(--line);font-size:14px;line-height:1.5;vertical-align:middle}
+.damgora .dgr-table :is(th,td):first-child{padding-left:28px}
+.damgora .dgr-table :is(th,td):last-child{padding-right:28px}
+.damgora .dgr-table .num{text-align:right;font-variant-numeric:tabular-nums}
+.damgora .dgr-table .dgr-alert{color:#b3261e;font-weight:600}
+.damgora .dgr-table code{background:none;padding:0;font-size:13px}
+.damgora .dgr-list tbody tr{position:relative}
+.damgora .dgr-list tbody tr:hover{background:#f8f9fa}
+.damgora .dgr-main a{font-size:15px;font-weight:600;color:var(--ink);text-decoration:none;overflow-wrap:anywhere}
+.damgora .dgr-main a::after{content:"";position:absolute;inset:0}
+.damgora .dgr-main a:focus{box-shadow:none;outline:0}
+.damgora .dgr-main a:focus-visible::after{outline:2px solid var(--accent);outline-offset:-2px}
+.damgora tr:hover .dgr-main a{color:var(--accent)}
+.damgora .dgr-main span{display:block;color:var(--muted);font-size:13px}
+.damgora .dgr-toolbar{padding:16px 28px 6px}
+.damgora .dgr-toolbar input[type=search]{max-width:320px}
+.damgora .dgr-none{margin:0;padding:28px;border-top:1px solid var(--line);color:var(--muted)}
+
+/* Status: a dot plus the word, so color is never the only signal */
+.damgora .dgr-status{display:inline-flex;align-items:center;gap:8px;margin-right:14px;white-space:nowrap}
+.damgora .dgr-status::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:currentColor}
+.damgora .dgr-status.dgr-current::before{background:#12834a}
+.damgora .dgr-status.dgr-outdated::before{background:#b3261e}
+.damgora .dgr-status.dgr-withdrawn::before{background:#1e1e1e}
+.damgora .dgr-status.dgr-draft::before{background:#fff;box-shadow:inset 0 0 0 2px #9a5b00}
+
+/* Settings */
+.damgora .dgr-section{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:48px;padding:32px 28px;border-bottom:1px solid var(--line)}
+.damgora .dgr-about h2{margin-bottom:6px}
+.damgora .dgr-about p{margin:0;max-width:36ch;color:var(--muted)}
+.damgora .dgr-sample{display:flex;align-items:flex-end;height:156px;margin:0 0 24px;padding:0 0 28px 14px;background:linear-gradient(#fff,#fff) 32px 0/calc(100% - 64px) calc(100% - 18px) no-repeat #e4e6e9;border-radius:8px;overflow:hidden}
+.damgora .dgr-stamp{display:flex;align-items:center;gap:4px;margin-left:26px}
+.damgora .dgr-stamp svg{display:block;width:92px;height:92px}
+.damgora .dgr-stamp p{margin:0;font-weight:700;font-size:12px;line-height:1.5}
+.damgora .dgr-stamp span{display:block;color:#000;overflow-wrap:anywhere}
+.damgora .dgr-footer{padding:20px 28px;text-align:right}
+
+/* One document */
+.damgora .dgr-card .button:not(.dgr-button){min-height:40px;padding:0 16px;border-radius:6px;font-size:14px}
+.damgora .dgr-start>form,.damgora.wrap>form{max-width:none}
+.damgora .dgr-card>form>p{margin:16px 0}
+.damgora .dgr-card>form>p:last-child{margin-bottom:0}
+.damgora .dgr-table td>a{text-decoration:none}
+.damgora .dgr-table td>a:hover,.damgora .dgr-table .button-link:hover{text-decoration:underline}
+.damgora .dgr-table td>strong{white-space:nowrap}
+.damgora .dgr-draft:not(.dgr-status){display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:36px}
+.damgora .dgr-preview iframe{display:block;width:100%;height:760px;border:1px solid var(--line);border-radius:6px;background:#eceef0}
+.damgora .dgr-problem{padding:16px 20px;border-radius:8px;background:#fbeceb}
+.damgora .dgr-problem p{margin:0 0 6px}
+.damgora .dgr-controls h3{margin:0 0 8px;font-size:14px}
+.damgora .dgr-controls ol{margin:12px 0 0 18px;font-size:14px}
+.damgora .dgr-controls li{margin-bottom:12px}
+.damgora .dgr-controls li .dgr-drop{margin-top:10px}
+.damgora .dgr-pair{display:flex;gap:16px}
+.damgora .dgr-pair span{flex:1}
+.damgora details{padding:14px 0;border-top:1px solid var(--line)}
+.damgora summary{cursor:pointer;font-size:14px;font-weight:600}
+.damgora .dgr-final{padding-top:16px;border-top:1px solid var(--line)}
+.damgora .dgr-final form{margin:14px 0 0}
+.damgora .dgr-table .dgr-inline{display:inline-block;margin:0}
+.damgora .dgr-table td>a[target]{margin-right:14px}
+.damgora .dgr-table .button-link{font-size:14px;text-decoration:none}
+.damgora .dgr-manage{padding:6px 28px}
+.damgora .dgr-manage details:first-child{border-top:0}
+.damgora .dgr-copy{display:flex;gap:10px;margin:10px 0 0}
+
+@media (max-width:1100px){
+.damgora .dgr-draft:not(.dgr-status){grid-template-columns:1fr}
+.damgora .dgr-preview iframe{height:60vh}
+}
+@media (max-width:782px){
+.damgora .dgr-card{padding:20px 16px}
+.damgora .dgr-manage{padding:4px 16px}
+.damgora .dgr-start,.damgora .dgr-section{grid-template-columns:1fr;gap:20px;padding:24px 16px}
+.damgora .dgr-flush>h2{padding:18px 16px 4px}
+.damgora .dgr-toolbar{padding:16px}
+.damgora .dgr-dialog{padding:20px}
+.damgora .dgr-table thead{display:none}
+.damgora .dgr-table tr{display:block;padding:12px 16px;border-top:1px solid var(--line)}
+.damgora .dgr-table td,.damgora .dgr-table .num,.damgora .dgr-table :is(td):first-child,.damgora .dgr-table :is(td):last-child{display:flex;justify-content:space-between;gap:16px;padding:4px 0;border:0;text-align:right}
+.damgora .dgr-table td.dgr-main:first-child{display:block;text-align:left;padding-bottom:6px}
+.damgora .dgr-table td[data-label]::before{content:attr(data-label);color:var(--muted);font-weight:400;text-align:left}
+.damgora .dgr-status{margin:0 0 0 14px}
+.damgora .dgr-sample{background-position:12px 0;background-size:calc(100% - 24px) calc(100% - 18px)}
+.damgora .dgr-stamp{margin-left:6px}
+.damgora .dgr-footer{padding:16px}
+.damgora .dgr-footer .button{width:100%}
+}
+@media (prefers-reduced-motion:reduce){.damgora .dgr-drop{transition:none}}
